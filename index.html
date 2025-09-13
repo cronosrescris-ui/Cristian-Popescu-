@@ -1,0 +1,236 @@
+<!--
+Cosmic Grain Numeric Universal – Hybrid Edition
+Conceput și semnat exclusiv de Cristian Popescu & GitHub Copilot Chat Assistant (2025)
+Original. Toate drepturile rezervate creatorilor.
+-->
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Cosmic Grain Numeric Universal | Cristian Popescu & Copilot</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="author" content="Cristian Popescu & GitHub Copilot Chat Assistant">
+  <meta name="description" content="Sistem numeric universal, fluxuri, operatori, semantică, export, feedback, donații, folosință maximă pe orice platformă.">
+  <link rel="icon" href="https://github.githubassets.com/favicons/favicon.svg">
+  <style>
+    html, body { background:#f8faff; font-family:'Segoe UI',Arial,sans-serif; margin:0; padding:0;}
+    .container { max-width:980px; margin:42px auto; background:#fff; border-radius:28px; box-shadow:0 12px 60px #aaa5; padding:48px 4vw;}
+    h1, h2 { text-align:center; font-family:'Segoe UI',sans-serif; margin-bottom:8px;}
+    h1 { font-size:2.4em; margin-top:0;}
+    h2 { font-size:1.3em;}
+    .row { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-bottom:22px;}
+    label { min-width:140px; font-weight:500;}
+    textarea, input, select, button { font-size:1.11em; padding:9px; border-radius:10px; border:1px solid #bbb;}
+    textarea { width:100%; min-height:85px; resize:vertical;}
+    select, input { flex:1;}
+    button { background:#4051b5; color:#fff; border:none; box-shadow:0 2px 10px #bbb3; cursor:pointer; transition:background .12s;}
+    button:hover { background:#1c265e;}
+    .results, .flux-table, .about, .donate, .feedback, .log, .extensii, .concept, .descriere { background:#f2f3ff; border-radius:18px; padding:20px; margin:18px 0;}
+    .results strong { color:#4051b5;}
+    .flux-table { width:100%; margin-top:18px; border-collapse:collapse;}
+    .flux-table th, .flux-table td { border:1px solid #bbb; padding:10px; text-align:center;}
+    .flux-table th { background:#e3e3fa;}
+    .export-btn {margin-top:10px;}
+    .donate { text-align:center;}
+    .footer { text-align:center; font-size:1em; color:#888; margin-top:38px;}
+    .advanced {background:#eeeafd;border-left:7px solid #4051b5;padding:14px 18px;}
+    .extensii { border-left:6px solid #233394;}
+    .concept { border-left:8px solid #6829b6; background:#efecff;}
+    .descriere { border-left:8px solid #0a9a4d; background:#e7fbe7;}
+    @media(max-width:780px){ .container{padding:10px;} }
+    @media(max-width:500px){ h1{font-size:1.3em;} .container{padding:2px;} .row{flex-direction:column;} }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>Cosmic Grain Numeric Universal<br><span style="font-size:0.65em;color:#6829b6;">Cristian Popescu & GitHub Copilot Chat Assistant</span></h1>
+  <div class="descriere">
+    <h2>Descriere și autorat</h2>
+    <strong>
+      Această aplicație numerică și semantică universală este concepută și semnată exclusiv de Cristian Popescu & GitHub Copilot Chat Assistant.<br>
+      <br>
+      <b>Utilizare maximă:</b>
+      <ul>
+        <li><b>Webnode</b>: Toate funcțiile (numeric, semantic, fluxuri, export, feedback, donații, detectare backend) sunt active. Se recomandă pentru utilizare profesională, VIP sau magazin.</li>
+        <li><b>GitHub Pages (Ghiphap)</b>: Funcții locale (procesare numerică, semantică, fluxuri, export, feedback, donații). Fără backend, dar totul rulează rapid.</li>
+        <li><b>Google Sites, Hosting Web</b>: Funcționează complet, procesare locală + backend dacă există.</li>
+        <li><b>Orice platformă</b>: Aplicația e hibridă, detectează automat backendul și folosește funcțiile maxime disponibile pe orice site.</li>
+      </ul>
+      <b>Proiect original, un concept care nu există nicăieri altundeva!</b>
+    </strong>
+  </div>
+  <form id="fluxForm" onsubmit="event.preventDefault();processFlux();">
+    <div class="row">
+      <label for="userInput">Input universal:</label>
+      <textarea id="userInput" placeholder="Introduceți orice text, date, cod, flux de lucru etc." required></textarea>
+    </div>
+    <div class="row">
+      <label for="tipInput">Tip procesare:</label>
+      <select id="tipInput">
+        <option value="numeric">Numeric</option>
+        <option value="semantic">Semantic</option>
+        <option value="universal" selected>Universal (numeric + semantic + flux)</option>
+        <option value="flux">Flux personalizat</option>
+      </select>
+    </div>
+    <button type="submit">Procesează fluxul</button>
+  </form>
+  <div class="results" id="results"></div>
+  <div class="feedback" id="feedback"></div>
+  <button class="export-btn" onclick="exportResults()">Exportă rezultatul (.txt)</button>
+  <button class="export-btn" onclick="downloadDemo()">Descarcă demo univers (.txt)</button>
+  <div class="donate">
+    <h2>Susține proiectul</h2>
+    <!-- PayPal integrare cu emailul tău aercerantik@gmail.com -->
+    <form action="https://www.paypal.com/donate" method="post" target="_blank">
+      <input type="hidden" name="business" value="aercerantik@gmail.com">
+      <input type="hidden" name="no_recurring" value="0">
+      <input type="hidden" name="item_name" value="Donație Cosmic Grain Numeric Universal - Cristian Popescu">
+      <input type="hidden" name="currency_code" value="EUR">
+      <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" border="0" name="submit" alt="Donează cu PayPal">
+    </form>
+    <div style="font-size:1.03em;">Totul gratuit, donație opțională. <br> <b>Semnat: Cristian Popescu & GitHub Copilot Chat Assistant</b></div>
+  </div>
+  <div class="about advanced">
+    <h2>Funcționalități extinse</h2>
+    <ul>
+      <li>Procesare locală în browser + procesare avansată cu backend (API)</li>
+      <li>Operatori universali: <b>0-9, 10²∞, 11²∞, radicali, sin, cos, log, feedback AI</b></li>
+      <li>Corelare semantică, fluxuri de lucru, feedback continuu, auto-corectare</li>
+      <li>Export, descărcare, vizualizare, partajare, donație PayPal</li>
+      <li>Design modular, extensibil, adaptiv, “ca la carte”</li>
+      <li>Detectare automată backend și procesare corectă (“hibrid” real)</li>
+      <li>Extensii: dashboard, vizualizare, export PDF/Excel, AI, NLP (integrabil la backend)</li>
+    </ul>
+  </div>
+  <div class="extensii">
+    <h2>Extinderi și integrare</h2>
+    <ul>
+      <li>Poate fi integrată pe orice platformă (Webnode, GitHub Pages, Google Sites, hosting dedicat)</li>
+      <li>Poate fi extinsă cu backend Python/Node pentru AI, NLP, autentificare, baze de date</li>
+      <li>Toate funcționalitățile local + server, după nevoie (hibrid real)</li>
+      <li>Ușor de personalizat, extins, modificat, adaptat la orice nevoie</li>
+    </ul>
+  </div>
+  <div class="concept">
+    <h2>Concept numeric original</h2>
+    <b>
+      Acest sistem este fundamentat pe operatorii: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10²∞, 11²∞ – fiecare având o logică matematică, semantică, logistică și evolutivă.<br>
+      Permite procesarea oricărui flux de lucru, text, cod, date, cu extindere la infinit, funcționalitate autodidactică, feedback automat, corelare semantică și numerică, export, descărcare.<br>
+      Totul este creat și semnat exclusiv de Cristian Popescu & GitHub Copilot Chat Assistant. Un concept cosmic, fără precedent.
+    </b>
+  </div>
+  <div class="footer">
+    &copy; 2025 <b>Cristian Popescu & GitHub Copilot Chat Assistant</b><br>
+    <a href="https://github.com/cronosrescris-ui/Tabelul-numeric-Cosmic-Grein-" target="_blank">Vezi pe GitHub</a>
+  </div>
+</div>
+<script>
+// CONFIGURARE: Setează URL-ul backendului tău dacă vrei funcționalitate completă
+const BACKEND_URL = "https://YOUR-BACKEND-URL-HERE/flux"; // ← backend API, dacă există
+
+function checkBackend(callback) {
+  fetch(BACKEND_URL, {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({input:"test",tip:"numeric"})
+  })
+  .then(r=>r.json())
+  .then(data=>{ callback(true); })
+  .catch(()=>{ callback(false); });
+}
+
+function processFlux() {
+  let input = document.getElementById('userInput').value.trim();
+  let tip = document.getElementById('tipInput').value;
+  if (!input) {
+    document.getElementById('results').innerHTML = "<i>Introduceți un text sau număr!</i>";
+    document.getElementById('feedback').innerHTML = "";
+    return;
+  }
+  checkBackend(function(backendActive){
+    if(backendActive){
+      document.getElementById('results').innerHTML = "<i>Se procesează (server)...</i>";
+      fetch(BACKEND_URL, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({input:input,tip:tip})
+      })
+      .then(r=>r.json())
+      .then(data=>{
+        let html = "<div>";
+        if(data.results){
+          for(let k in data.results){
+            html += `<b>${k}:</b> ${data.results[k]}<br>`;
+          }
+        }
+        if(data.flux){
+          html += "<h3>Flux de lucru:</h3><table class='flux-table'>";
+          html += "<tr><th>Cod</th><th>Domeniu</th><th>Acțiune</th><th>Descriere</th></tr>";
+          for(let f of data.flux){
+            html += `<tr><td>${f.cod}</td><td>${f.domeniu}</td><td>${f.act}</td><td>${f.descr}</td></tr>`;
+          }
+          html += "</table>";
+        }
+        html += "</div>";
+        document.getElementById('results').innerHTML = html;
+        document.getElementById('feedback').innerHTML = "<b>Feedback:</b> Procesare completă, corelare avansată, export și descărcare disponibile.";
+      })
+      .catch(()=>{
+        document.getElementById('results').innerHTML = "<b>Eroare la procesare backend. Se va folosi procesarea locală.</b>";
+        localProcess(input, tip);
+      });
+    } else {
+      localProcess(input, tip);
+    }
+  });
+}
+
+function localProcess(input, tip){
+  let output = '';
+  let feedbackText = '';
+  let numericResults = {};
+  let semanticResults = {};
+  let fluxResults = [];
+  if (tip === 'numeric' || tip === 'universal') {
+    let x = parseFloat(input);
+    if (isNaN(x)) x = input.length;
+    numericResults = processNumericOperators(x);
+    output += `<h3>Rezultate numerice:</h3><table class="flux-table"><tr><th>Operator</th><th>Rezultat</th></tr>`;
+    for (let key in numericResults) {
+      output += `<tr><td>${key}</td><td>${numericResults[key]}</td></tr>`;
+    }
+    output += `</table>`;
+    feedbackText += "<b>Feedback numeric:</b> Procesare numerică locală.";
+  }
+  if (tip === 'semantic' || tip === 'universal') {
+    semanticResults = processSemanticOperators(input);
+    output += `<h3>Rezultate semantice:</h3><table class="flux-table"><tr><th>Analiză</th><th>Rezultat</th></tr>`;
+    for (let key in semanticResults) {
+      output += `<tr><td>${key}</td><td>${semanticResults[key]}</td></tr>`;
+    }
+    output += `</table>`;
+    feedbackText += "<br><b>Feedback semantic:</b> " + semanticResults["Feedback"];
+  }
+  if (tip === 'flux' || tip === 'universal') {
+    fluxResults = processFluxOperators(input);
+    output += `<h3>Flux de lucru universal:</h3><table class="flux-table"><tr><th>Cod</th><th>Domeniu</th><th>Acțiune</th><th>Descriere</th></tr>`;
+    for (let f of fluxResults) {
+      output += `<tr><td>${f.cod}</td><td>${f.domeniu}</td><td>${f.act}</td><td>${f.descr}</td></tr>`;
+    }
+    output += `</table>`;
+    feedbackText += "<br><b>Feedback flux:</b> Flux de lucru local generat.";
+  }
+  output += `<div style="margin-top:16px;"><b>Feedback sistem:</b> Flux procesat local. Poți exporta, descărca, partaja!</div>`;
+  document.getElementById('results').innerHTML = output;
+  document.getElementById('feedback').innerHTML = feedbackText;
+}
+
+function processNumericOperators(x) {
+  let results = {};
+  if (isNaN(x)) x = 0;
+  results["0 (Ancoră)"] = x;
+  results["1 (Inițiere)"] = x + 1;
+  results["2 (La pătrat la infinit)"] = Math.pow(x,2);
+  results["3 (Oglindă - simetric)"] = x % 2 === 0 ? x : -x;
+  results["3
